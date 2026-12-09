@@ -6,7 +6,7 @@
 
 Uncial renders Markdown files and edits them in place. It supports GitHub-flavored Markdown with math and diagrams, previews files in Finder with Quick Look, and never runs a script from the document.
 
-Created by Maksim Radaev/[[@vflame6](https://github.com/vflame6)](https://github.com/vflame6).
+Created by Maksim Radaev/[@vflame6](https://github.com/vflame6).
 
 ## Features
 
@@ -41,23 +41,23 @@ uncial notes.md
 uncial *.md
 ```
 
-See [[Install](https://github.com/vflame6/uncial/wiki/Install)](https://github.com/vflame6/uncial/wiki/Install) for building from source and enabling the Quick Look extensions.
+See [Install](https://github.com/vflame6/uncial/wiki/Install) for building from source and enabling the Quick Look extensions.
 
 ## Pages
 
-- **[[Install](https://github.com/vflame6/uncial/wiki/Install)](https://github.com/vflame6/uncial/wiki/Install)** - requirements, Homebrew, building from source, the `uncial` command, the Quick Look extensions
-- **[[Usage](https://github.com/vflame6/uncial/wiki/Usage)](https://github.com/vflame6/uncial/wiki/Usage)** - opening and exporting files, the four modes, saving, Live Preview and editor options
-- **[[Development](https://github.com/vflame6/uncial/wiki/Development)](https://github.com/vflame6/uncial/wiki/Development)** - make targets, releases, project structure
+- **[Install](https://github.com/vflame6/uncial/wiki/Install)** - requirements, Homebrew, building from source, the `uncial` command, the Quick Look extensions
+- **[Usage](https://github.com/vflame6/uncial/wiki/Usage)** - opening and exporting files, the four modes, saving, Live Preview and editor options
+- **[Development](https://github.com/vflame6/uncial/wiki/Development)** - make targets, releases, project structure
 
 ## Support
 
-Questions, issues, or feature requests? Open an issue on [[GitHub](https://github.com/vflame6/uncial/issues)](https://github.com/vflame6/uncial/issues).
+Questions, issues, or feature requests? Open an issue on [GitHub](https://github.com/vflame6/uncial/issues).
 
-Follow development updates on [[Telegram](https://t.me/vflame6)](https://t.me/vflame6).
+Follow development updates on [Telegram](https://t.me/vflame6).
 
 ## Links
 
-- **GitHub:** [[github.com/vflame6/uncial](https://github.com/vflame6/uncial)](https://github.com/vflame6/uncial)
-- **Releases:** [[github.com/vflame6/uncial/releases](https://github.com/vflame6/uncial/releases)](https://github.com/vflame6/uncial/releases)
-- **Issues:** [[github.com/vflame6/uncial/issues](https://github.com/vflame6/uncial/issues)](https://github.com/vflame6/uncial/issues)
-- **Author:** Maksim Radaev/[[@vflame6](https://github.com/vflame6)](https://github.com/vflame6)
+- **GitHub:** [github.com/vflame6/uncial](https://github.com/vflame6/uncial)
+- **Releases:** [github.com/vflame6/uncial/releases](https://github.com/vflame6/uncial/releases)
+- **Issues:** [github.com/vflame6/uncial/issues](https://github.com/vflame6/uncial/issues)
+- **Author:** Maksim Radaev/[@vflame6](https://github.com/vflame6)
