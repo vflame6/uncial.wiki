@@ -7,7 +7,7 @@
 - macOS 14 Sonoma or later.
 - Xcode 26 to build from source.
 
-## [Homebrew](https://brew.sh/)
+## Homebrew
 
 With [Homebrew](https://brew.sh):
 
