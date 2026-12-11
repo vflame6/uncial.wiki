@@ -37,7 +37,7 @@ make install SIGN_IDENTITY=-
 
 ## The `uncial` Command
 
-Without Homebrew, open Settings ▸ General ▸ Command Line and click Install to put the `uncial` command in `/usr/local/bin` (macOS asks for an administrator password when that folder is not yours). The command opens the copy of Uncial it belongs to, so keep the app in `/Applications`.
+Without Homebrew, open Settings ▸ General ▸ Command Line and click Install to put the `uncial` command in `/usr/local/bin` (macOS asks for an administrator password when that folder is not yours). The command opens the copy of Uncial it belongs to, so keep the app in `/Applications`. [Usage](https://github.com/vflame6/uncial/wiki/Usage#command-line) lists what the command does.
 
 ## Enabling the Quick Look extensions
 
