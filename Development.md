@@ -21,7 +21,7 @@ The Makefile exports `DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer`,
 
 `make test` runs the package's tests and the app's. The app hosts its own tests and stays out of the way while it does: no Dock icon after the moment a launch takes, no window to see, and it does not take the keyboard. `TEST_RUNNER_UNCIAL_TESTS_VISIBLE=1 make test` shows the windows, to watch a test.
 
-The claims in [SECURITY.md](https://github.com/vflame6/uncial/blob/main/SECURITY.md) each name the tests that prove them, and one test checks that every name there is a test that exists and that the bundled libraries are listed at the versions their notices record. A new claim goes into that table with its test.
+The claims in [SECURITY.md](https://github.com/vflame6/uncial/blob/main/SECURITY.md) each name the tests that prove them. A new claim goes into that table with its test.
 
 ## Releases
 

@@ -41,7 +41,7 @@ Live Preview is the rendered page with a caret in it. Away from the caret the te
 - A line of code longer than the column is cut at the edge of its box, as on the page; with the caret in the block it wraps and shows whole.
 - A click on a task's box checks or unchecks it.
 
-What the page does on a click or a scroll is not there: nothing folds open, and code and tables do not scroll sideways. Raw HTML blocks beyond inline tags and alignment show as their text, and Live Preview does not read custom CSS.
+What the page does on a click or a scroll is not there: nothing folds open, and code does not scroll sideways. A table too wide for the column does: swipe sideways over it with two fingers, or turn the wheel with Shift held. Raw HTML blocks beyond inline tags and alignment show as their text, and Live Preview does not read custom CSS.
 
 ## Editor Options
 
